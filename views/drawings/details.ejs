@@ -3,7 +3,7 @@ rpm<!DOCTYPE html>
 <%- include('../partials/head.ejs') %>
 
 <body>
-    <%- include('../partials/nav.ejs') %>
+    <%- include('../partials/auth_nav.ejs') %>
 
 
 
@@ -63,7 +63,7 @@ rpm<!DOCTYPE html>
             })
             .then((response) => response.json())
             .then((data) => window.location.href = data.redirect)
-            .catch(err => console.log(err));
+            .catch(err => console.error(err));
         })
     </script>
 
